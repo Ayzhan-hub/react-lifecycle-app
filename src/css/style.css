@@ -1,0 +1,159 @@
+@import "./reset.css";
+@import "./variables.css";
+
+body {
+  font-family: "Roboto", sans-serif;
+  background: var(--bg);
+}
+
+.container {
+  max-width: 1200px;
+  width: 80%;
+  margin: 60px auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-gap: 24px 32px;
+}
+
+.header {
+  background: var(--dark);
+  padding: 24px 0;
+}
+
+.nav {
+  max-width: 1200px;
+  width: 80%;
+  margin: 0 auto;
+}
+
+.nav-title {
+  font-size: 32px;
+  line-height: 48px;
+  font-weight: 700;
+  color: var(--white);
+}
+
+.counter {
+  padding: 24px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.counter:not(:last-child) {
+  margin-bottom: 32px;
+}
+
+.counter-title {
+  font-size: 28px;
+  line-height: 40px;
+  font-weight: 700;
+  text-align: center;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.counter-body {
+  padding-top: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.counter-button {
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--border);
+  border-radius: 100%;
+  color: var(--white);
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.counter-button__green {
+  background: var(--green);
+}
+
+.counter-button__green:hover {
+  background: var(--green-hover);
+}
+
+.counter-button__red {
+  background: var(--red);
+}
+
+.counter-button__red:hover {
+  background: var(--red-hover);
+}
+
+.counter-number {
+  line-height: 80px;
+  font-weight: 700;
+}
+
+.small {
+  font-size: 36px;
+}
+
+.medium {
+  font-size: 48px;
+}
+
+.large {
+  font-size: 64px;
+}
+
+.counter-size-list {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+}
+
+.counter-size-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--border);
+  background: var(--white-btn);
+  font-size: 20px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.counter-size-item:hover {
+  background: var(--white-btn-hover);
+}
+
+.counter-size-item:active {
+  background: var(--border);
+}
+
+.counter-size-item__active {
+  background: var(--border);
+}
+
+.toggle-btn {
+  min-width: 120px;
+  padding: 12px 24px;
+  border-radius: 8px;
+  background: var(--yellow);
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 24px;
+  transition: 0.2s ease;
+}
+
+.toggle-btn:hover {
+  cursor: pointer;
+  background: var(--yellow-hover);
+}

@@ -1,0 +1,14 @@
+:root {
+  --bg: #eef7f9;
+  --border: #dadada;
+  --dark: #353b45;
+  --white: #fff;
+  --red: #e35c3c;
+  --red-hover: #c44e35;
+  --green: #689f27;
+  --green-hover: #53881e;
+  --yellow: #ffb71a;
+  --yellow-hover: #ffc954;
+  --white-btn: #efefef;
+  --white-btn-hover: #eaeaea;
+}
